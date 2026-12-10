@@ -1,0 +1,4 @@
+.env
+instalado/
+node_modules/
+*.log
